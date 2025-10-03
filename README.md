@@ -109,7 +109,7 @@ Percentage spent by category
 
 ## Files
 
-* **`budget.py`** → Contains the `Category` class and helper functions (`expenditure`, `create_spend_chart`)
+* **`Budget.py`** → Contains the `Category` class and helper functions (`expenditure`, `create_spend_chart`)
 * **`README.md`** → Project documentation
 
 ---
